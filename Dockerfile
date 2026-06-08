@@ -1,7 +1,7 @@
 FROM python:3.12-slim
 
 LABEL maintainer="qxzy-24"
-LABEL description="GitHub Scout Bot — AI-powered GitHub security scanner"
+LABEL description="RepoGuard — AI-powered GitHub security scanner Telegram bot"
 
 # Prevent Python from writing .pyc files and enable unbuffered stdout
 ENV PYTHONDONTWRITEBYTECODE=1

@@ -1,8 +1,8 @@
 <div align="center">
 
-# 🔎 GitHub Scout Bot
+# 🛡️ RepoGuard
 
-**An autonomous AI-powered Telegram bot that hunts for security vulnerabilities, code quality issues, and architecture flaws across GitHub — then reports them straight to your chat.**
+**An autonomous AI-powered Telegram bot that hunts for security vulnerabilities, code quality issues, and architecture flaws across GitHub repositories — then reports them straight to your chat.**
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://python.org)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -89,8 +89,8 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/qxzy-24/github-scout-bot.git
-cd github-scout-bot
+git clone https://github.com/qxzy-24/repoguard.git
+cd repoguard
 
 # Create a virtual environment (recommended)
 python -m venv .venv
@@ -136,8 +136,8 @@ sudo systemctl enable --now github-scout-bot
 
 ```bash
 # Build and run
-docker build -t github-scout-bot .
-docker run -d --env-file .env --name scout github-scout-bot
+docker build -t repoguard .
+docker run -d --env-file .env --name repoguard repoguard
 ```
 
 ---
@@ -175,7 +175,7 @@ When an OpenRouter API key is configured, flagged code snippets are sent to an L
 ## 📁 Project Structure
 
 ```
-github-scout-bot/
+repoguard/
 ├── bot.py                    # Telegram bot handlers and orchestration
 ├── scanner.py                # GitHub search + code analysis engine
 ├── report.py                 # Telegram message formatter with chunking
