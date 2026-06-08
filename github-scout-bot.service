@@ -1,0 +1,13 @@
+[Unit]
+Description=GitHub Scout Bot
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/github-scout-bot
+ExecStart=/opt/github-scout-bot/venv/bin/python bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
